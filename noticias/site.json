@@ -1,0 +1,15 @@
+{
+ "nome": "Observatório da Política em Uberlândia",
+ "url": "https://andredpadua.github.io/observatorio-da-politica-em-uberlandia/",
+ "de": "de Uberlândia",
+ "dados": "CIDADE",
+ "materia": "https://sapl.uberlandia.mg.leg.br/materia/",
+ "veto": "do prefeito",
+ "retirar": true,
+ "ilustracao": "Ilustração de Uberlândia",
+ "escuro": [
+  696,
+  912
+ ],
+ "largura": 1200
+}
