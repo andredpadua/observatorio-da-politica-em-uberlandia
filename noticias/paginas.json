@@ -266,5 +266,125 @@
   },
   "previa": "1-1hof522",
   "fatos": []
+ },
+ {
+  "endereco": "restos-de-poda-vao-custar-ate-r-7-1-milhoes-sem-licitacao",
+  "publicada": "2026-12-25",
+  "edicao": {
+   "tag": "Dinheiro público",
+   "titulo": "Restos de poda vão custar até R$ 7,1 milhões, sem licitação",
+   "resumo": "A Prefeitura contratou em caráter de emergência a Ecomulti, que já fazia o serviço desde 2020. O preço é de R$ 254,31 por tonelada, por até um ano. O contrato acaba antes se a licitação em andamento terminar.",
+   "angulo": "A data do fim do contrato era conhecida: 21/12/2026, limite máximo da lei. Uma licitação de 2025 foi cancelada para refazer as regras, e a nova só chegou ao setor de compras em outubro.",
+   "fonte": "Processo no PNCP",
+   "url": "https://pncp.gov.br/app/editais/18431312000620/2026/622",
+   "data": "2026-12-23"
+  },
+  "edicao_de": "2026-12-25",
+  "apuracao": {
+   "eixo": "Dinheiro público",
+   "titulo": "Por que o destino das podas foi contratado sem licitação",
+   "resumo": "O contrato 536/2020 durou seis anos, o máximo permitido, e venceu em 21/12. O pregão 557/2025 foi cancelado para mudar o modelo, com compostagem no lugar do aterro. O pregão 609/2026 chegou ao setor de compras em 6/10 e ainda esperava parecer jurídico. A Ecomulti segue no serviço por até um ano, com teto de R$ 7.119.662,76 para 27.996 toneladas.",
+   "porque": "A lei permite a dispensa para não parar um serviço essencial. O contrato de emergência não pode ser prorrogado, e a Prefeitura só paga pela tonelada pesada.",
+   "doc": "Autorização e justificativa da dispensa 706/2026",
+   "url": "https://pncp.gov.br/app/editais/18431312000620/2026/622",
+   "docs": [],
+   "data": "2026-12-23"
+  },
+  "fatos": [
+   {
+    "tipo": "prefeitura",
+    "data": "2026-12-23",
+    "texto": "Podas e capina sem licitação",
+    "url": "https://pncp.gov.br/app/editais/18431312000620/2026/622"
+   }
+  ],
+  "previa": "1-1x8aqkx"
+ },
+ {
+  "endereco": "cinco-pessoas-sao-presas-em-investigacao-sobre-verba-de-pacientes",
+  "publicada": "2026-12-25",
+  "edicao": {
+   "tag": "Dinheiro público",
+   "titulo": "Cinco pessoas são presas em investigação sobre verba de pacientes do SUS",
+   "resumo": "O Ministério Público apura o desvio de mais de R$ 7 milhões do Tratamento Fora do Domicílio, que paga viagem de quem se trata em outra cidade. Uma servidora é apontada como líder. A Justiça bloqueou bens de ao menos nove investigados.",
+   "angulo": "As prisões são preventivas, sem julgamento. A Prefeitura diz que avisou os órgãos de controle no início de 2025, abriu processo disciplinar e faz auditoria. As reportagens não trazem a versão dos investigados.",
+   "fonte": "V9 TV Uberlândia",
+   "url": "https://painel.prod.unitri.edu.br/destaques/operacao-prende-cinco-suspeitos-de-desviar-r-7-milhoes-do-tratamento-de-pacientes-do-sus-em-uberlandia/",
+   "data": "2026-12-18"
+  },
+  "edicao_de": "2026-12-25",
+  "fatos": [],
+  "previa": "1-13ejrl9"
+ },
+ {
+  "endereco": "postos-de-saude-ficam-fechados-ate-domingo",
+  "publicada": "2026-12-25",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Postos de saúde ficam fechados até domingo",
+   "resumo": "As UAIs atendem urgência todos os dias. Os ônibus rodam em horário de domingo hoje e de sábado amanhã. A coleta de lixo volta no sábado.",
+   "angulo": "Quem precisa de consulta ou vacina deve se programar para a semana que vem. A Defesa Civil atende no 199.",
+   "fonte": "Prefeitura de Uberlândia",
+   "url": "https://www.uberlandia.mg.gov.br/2026/12/23/confira-como-ficam-os-servicos-municipais-de-24-a-27-de-dezembro-2/",
+   "data": "2026-12-23"
+  },
+  "edicao_de": "2026-12-25",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2026-12-28",
+    "texto": "Postos de saúde e repartições reabrem depois do Natal.",
+    "url": "https://www.uberlandia.mg.gov.br/2026/12/23/confira-como-ficam-os-servicos-municipais-de-24-a-27-de-dezembro-2/"
+   }
+  ],
+  "previa": "1-13bhs1b"
+ },
+ {
+  "endereco": "o-que-pode-e-o-que-nao-pode-no-reveillon-do-parque-do-sabia",
+  "publicada": "2026-12-25",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "O que pode e o que não pode no Réveillon do Parque do Sabiá",
+   "resumo": "A festa vai das 16h do dia 31 à 1h. Pode entrar com garrafa plástica vazia, toalha e canga. Bebida, comida, vidro e cadeira de praia ficam de fora. Os fogos são de baixo ruído.",
+   "angulo": "A entrada terá reconhecimento facial. Cabe perguntar por quanto tempo as imagens ficam guardadas.",
+   "fonte": "Prefeitura de Uberlândia",
+   "url": "https://www.uberlandia.mg.gov.br/2026/12/23/prefeitura-intensifica-trabalho-para-a-realizacao-da-virada-das-aguas-reveillon-2026-2027/",
+   "data": "2026-12-23"
+  },
+  "edicao_de": "2026-12-25",
+  "fatos": [],
+  "previa": "1-g7xh01"
+ },
+ {
+  "endereco": "campanha-arrecada-mais-de-3-mil-brinquedos",
+  "publicada": "2026-12-25",
+  "edicao": {
+   "tag": "Prefeitura",
+   "titulo": "Campanha arrecada mais de 3 mil brinquedos",
+   "resumo": "As doações vão para Icasu, Fundação Maçônica, duas unidades da Missão Sal da Terra e Instituto Mãos Solidárias.",
+   "angulo": "São essas entidades que fazem o brinquedo chegar às crianças.",
+   "fonte": "Prefeitura de Uberlândia",
+   "url": "https://www.uberlandia.mg.gov.br/2026/12/23/prefeitura-e-parceiro-arrecadam-mais-de-3-mil-brinquedos-neste-natal/",
+   "data": "2026-12-23"
+  },
+  "edicao_de": "2026-12-25",
+  "fatos": [],
+  "previa": "1-1nbo8db"
+ },
+ {
+  "endereco": "prefeitura-publicou-r-211-milhoes-em-compras-75-em-saude",
+  "publicada": "2026-12-25",
+  "apuracao": {
+   "eixo": "Dinheiro público",
+   "titulo": "Prefeitura publicou R$ 211 milhões em compras, 75% em saúde",
+   "resumo": "Foram 100 licitações e contratações de 5/11 a 25/12. Entram na conta a policlínica do bairro Martins e quatro postos de saúde.",
+   "porque": "As propostas para a policlínica vão até 8 de janeiro.",
+   "doc": "Compras da Prefeitura no PNCP",
+   "url": "https://pncp.gov.br/app/editais?q=&orgaos=18431312000620",
+   "docs": [],
+   "data": "2026-12-25"
+  },
+  "fatos": [],
+  "previa": "1-11nx6e7"
  }
 ]
