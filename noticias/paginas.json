@@ -386,5 +386,83 @@
   },
   "fatos": [],
   "previa": "1-11nx6e7"
+ },
+ {
+  "endereco": "calor-de-39-c-e-risco-de-temporal-no-domingo",
+  "publicada": "2026-12-26",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Calor de 39 °C e risco de temporal no domingo",
+   "resumo": "O alerta de onda de calor vai até as 18h de segunda (28), e a umidade pode cair a 20%. No domingo (27), há aviso de chuva forte, vento de até 60 km/h e granizo.",
+   "angulo": "Idosos, crianças e quem trabalha na rua sofrem mais. A Defesa Civil atende no 199 e os Bombeiros, no 193.",
+   "fonte": "Paranaíba Mais",
+   "url": "https://paranaibamais.com.br/tempo/uberlandia-pode-chegar-a-39c-no-fim-de-semana-inmet-alerta-para-onda-de-calor-e-tempestades/",
+   "data": "2026-12-26"
+  },
+  "edicao_de": "2026-12-26",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2026-12-28",
+    "texto": "Fim previsto do alerta de onda de calor, às 18h.",
+    "url": "https://paranaibamais.com.br/tempo/uberlandia-pode-chegar-a-39c-no-fim-de-semana-inmet-alerta-para-onda-de-calor-e-tempestades/"
+   }
+  ],
+  "previa": "1-izjlku"
+ },
+ {
+  "endereco": "morre-geraldinho-rezende-vereador-por-dois-mandatos",
+  "publicada": "2026-12-26",
+  "edicao": {
+   "tag": "Câmara",
+   "titulo": "Morre Geraldinho Rezende, vereador por dois mandatos",
+   "resumo": "Ele tinha 63 anos, tratava um câncer havia 12 e morreu em Natal (RN) no dia 24. O velório é no domingo (27), a partir das 7h, no plenário da Câmara, aberto ao público.",
+   "angulo": "Eleito em 1996 e reeleito em 2000 pelo então PMDB, ele esteve na Câmara de 1997 a 2004.",
+   "fonte": "Paranaíba Mais",
+   "url": "https://paranaibamais.com.br/obituario/velorio-de-geraldinho-rezende-sera-aberto-ao-publico-na-camara-de-uberlandia-veja-detalhes/",
+   "data": "2026-12-25"
+  },
+  "edicao_de": "2026-12-26",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2026-12-27",
+    "texto": "Velório de Geraldinho Rezende, a partir das 7h, no plenário da Câmara.",
+    "url": "https://paranaibamais.com.br/obituario/velorio-de-geraldinho-rezende-sera-aberto-ao-publico-na-camara-de-uberlandia-veja-detalhes/"
+   }
+  ],
+  "previa": "1-31z0rn"
+ },
+ {
+  "endereco": "passageiros-esperam-mais-de-cinco-horas-na-rodoviaria",
+  "publicada": "2026-12-26",
+  "edicao": {
+   "tag": "Demandas da população",
+   "titulo": "Passageiros esperam mais de cinco horas na rodoviária",
+   "resumo": "Os atrasos foram na véspera de Natal, em viagens para Caldas Novas (GO). A empresa disse que remarcaria os horários e daria alimentação. O feriado teve 37 ônibus extras, de 24 a 27/12.",
+   "angulo": "Com mais de uma hora de atraso, o passageiro pode exigir outra empresa ou o dinheiro de volta. Acima de três horas, tem direito a alimentação. A ANTT atende no 166 e o Procon, no 151.",
+   "fonte": "Paranaíba Mais",
+   "url": "https://paranaibamais.com.br/transito/passageiros-enfrentam-atrasos-de-ate-5-horas-na-rodoviaria-de-uberlandia-na-vespera-de-natal/",
+   "data": "2026-12-24"
+  },
+  "edicao_de": "2026-12-26",
+  "fatos": [],
+  "previa": "1-3pwltm"
+ },
+ {
+  "endereco": "prefeitura-publicou-r-210-milhoes-em-compras-75-em-saude",
+  "publicada": "2026-12-26",
+  "apuracao": {
+   "eixo": "Dinheiro público",
+   "titulo": "Prefeitura publicou R$ 210 milhões em compras, 75% em saúde",
+   "resumo": "Foram 94 licitações e contratações de 6/11 a 26/12. Entram na conta a policlínica do bairro Martins e quatro postos de saúde.",
+   "porque": "As propostas para a policlínica vão até 8 de janeiro.",
+   "doc": "Compras da Prefeitura no PNCP",
+   "url": "https://pncp.gov.br/app/editais?q=&orgaos=18431312000620",
+   "docs": [],
+   "data": "2026-12-26"
+  },
+  "fatos": [],
+  "previa": "1-7yz2gi"
  }
 ]
