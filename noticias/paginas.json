@@ -455,14 +455,62 @@
   "apuracao": {
    "eixo": "Dinheiro público",
    "titulo": "Prefeitura publicou R$ 210 milhões em compras, 75% em saúde",
-   "resumo": "Foram 94 licitações e contratações de 6/11 a 26/12. Entram na conta a policlínica do bairro Martins e quatro postos de saúde.",
+   "resumo": "Foram 94 licitações e contratações de 7/11 a 27/12. Entram na conta a policlínica do bairro Martins e quatro postos de saúde.",
    "porque": "As propostas para a policlínica vão até 8 de janeiro.",
    "doc": "Compras da Prefeitura no PNCP",
    "url": "https://pncp.gov.br/app/editais?q=&orgaos=18431312000620",
    "docs": [],
-   "data": "2026-12-26"
+   "data": "2026-12-27"
   },
   "fatos": [],
   "previa": "1-7yz2gi"
+ },
+ {
+  "endereco": "vento-derruba-arvores-muro-e-telhados-na-zona-oeste",
+  "publicada": "2026-12-27",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Vento derruba árvores, muro e telhados na zona oeste",
+   "resumo": "O temporal da tarde de sábado (26) atingiu o Jardim Europa, o Jardim Célia e as avenidas Tônico Rezende, dos Ipês e Antônio Matias Montana. No Jardim Europa, faltou luz. Neste domingo, a cidade segue sob alerta de tempestade, com risco de granizo.",
+   "angulo": "A Defesa Civil fala em possível microexplosão, um jato de vento que desce da nuvem e se concentra em poucos quilômetros. Emergência: 199 (Defesa Civil) e 193 (Bombeiros).",
+   "fonte": "Paranaíba Mais",
+   "url": "https://paranaibamais.com.br/tempo/microexplosao-atmosferica-entenda-o-fenomeno-que-causou-danos-na-regiao-oeste-de-uberlandia/",
+   "data": "2026-12-26"
+  },
+  "edicao_de": "2026-12-27",
+  "fatos": [],
+  "previa": "1-160yivf"
+ },
+ {
+  "endereco": "ufu-tera-farmacia-e-curso-de-robotica-e-ia-em-uberlandia",
+  "publicada": "2026-12-27",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "UFU terá Farmácia e curso de robótica e IA em Uberlândia",
+   "resumo": "Os dois são noturnos, com 30 vagas por turma. Farmácia seleciona pelo vestibular 2027/2. Automação, Robótica e Inteligência Artificial usa o SiSU e vestibular próprio. Outros três cursos, entre eles Medicina, vão para Ituiutaba.",
+   "angulo": "Curso à noite abre a universidade pública para quem trabalha de dia.",
+   "fonte": "Paranaíba Mais",
+   "url": "https://paranaibamais.com.br/educacao/ufu-tera-5-novos-cursos-de-graduacao-em-2027-veja-quais-sao-e-onde-serao-oferecidos/",
+   "data": "2026-12-24"
+  },
+  "edicao_de": "2026-12-27",
+  "fatos": [],
+  "previa": "1-1tihzyb"
+ },
+ {
+  "endereco": "advogado-e-preso-por-suspeita-de-incitar-ataque-a-lula",
+  "publicada": "2026-12-27",
+  "edicao": {
+   "tag": "Demandas da população",
+   "titulo": "Advogado é preso por suspeita de incitar ataque a Lula",
+   "resumo": "A Polícia Rodoviária Federal o abordou na BR-050 no sábado (26) e cumpriu um mandado de prisão. Segundo a Polícia Federal, ele publicou vídeo com ameaças ao presidente e incentivo à violência.",
+   "angulo": "O inquérito está em andamento e não há condenação. A reportagem não traz a versão da defesa.",
+   "fonte": "Paranaíba Mais",
+   "url": "https://paranaibamais.com.br/seguranca/advogado-de-uberlandia-suspeito-de-incentivar-atentado-contra-o-presidente-lula-e-preso/",
+   "data": "2026-12-26"
+  },
+  "edicao_de": "2026-12-27",
+  "fatos": [],
+  "previa": "1-1ps7ldy"
  }
 ]
