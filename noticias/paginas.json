@@ -400,14 +400,7 @@
    "data": "2026-12-26"
   },
   "edicao_de": "2026-12-26",
-  "fatos": [
-   {
-    "tipo": "agenda",
-    "data": "2026-12-28",
-    "texto": "Fim previsto do alerta de onda de calor, às 18h.",
-    "url": "https://paranaibamais.com.br/tempo/uberlandia-pode-chegar-a-39c-no-fim-de-semana-inmet-alerta-para-onda-de-calor-e-tempestades/"
-   }
-  ],
+  "fatos": [],
   "previa": "1-izjlku"
  },
  {
@@ -471,7 +464,7 @@
   "edicao": {
    "tag": "Serviços e obras",
    "titulo": "Vento derruba árvores, muro e telhados na zona oeste",
-   "resumo": "O temporal da tarde de sábado (26) atingiu o Jardim Europa, o Jardim Célia e as avenidas Tônico Rezende, dos Ipês e Antônio Matias Montana. No Jardim Europa, faltou luz. Neste domingo, a cidade segue sob alerta de tempestade, com risco de granizo.",
+   "resumo": "O temporal da tarde de sábado (26) atingiu o Jardim Europa, o Jardim Célia e as avenidas Tônico Rezende, dos Ipês e Antônio Matias Montana. No Jardim Europa, faltou luz. Neste domingo (27), a Defesa Civil emitiu alerta amarelo de chuva moderada a forte.",
    "angulo": "A Defesa Civil fala em possível microexplosão, um jato de vento que desce da nuvem e se concentra em poucos quilômetros. Emergência: 199 (Defesa Civil) e 193 (Bombeiros).",
    "fonte": "Paranaíba Mais",
    "url": "https://paranaibamais.com.br/tempo/microexplosao-atmosferica-entenda-o-fenomeno-que-causou-danos-na-regiao-oeste-de-uberlandia/",
@@ -503,7 +496,7 @@
   "edicao": {
    "tag": "Demandas da população",
    "titulo": "Advogado é preso por suspeita de incitar ataque a Lula",
-   "resumo": "A Polícia Rodoviária Federal o abordou na BR-050 no sábado (26) e cumpriu um mandado de prisão. Segundo a Polícia Federal, ele publicou vídeo com ameaças ao presidente e incentivo à violência.",
+   "resumo": "A Polícia Rodoviária Federal o abordou na BR-050 no sábado (26) e cumpriu um mandado de prisão. Segundo a Polícia Federal, ele publicou vídeo com ameaças ao presidente e incentivo à violência. A OAB Uberlândia informou que o registro dele é do Distrito Federal, não da subseção local.",
    "angulo": "O inquérito está em andamento e não há condenação. A reportagem não traz a versão da defesa.",
    "fonte": "Paranaíba Mais",
    "url": "https://paranaibamais.com.br/seguranca/advogado-de-uberlandia-suspeito-de-incentivar-atentado-contra-o-presidente-lula-e-preso/",
@@ -512,5 +505,76 @@
   "edicao_de": "2026-12-27",
   "fatos": [],
   "previa": "1-1ps7ldy"
+ },
+ {
+  "endereco": "tribunal-manda-cumprir-ja-a-cassacao-de-ronaldo-tannus",
+  "publicada": "2026-12-27",
+  "edicao": {
+   "tag": "Câmara",
+   "titulo": "Tribunal manda cumprir já a cassação de Ronaldo Tannús",
+   "resumo": "O Tribunal Regional Eleitoral rejeitou, por unanimidade, o recurso do vereador (Podemos) e retirou a suspensão que o mantinha no cargo. O acórdão é de 21/12. A vaga vai para Guilherme de Freitas, primeiro suplente da federação PSDB-Cidadania.",
+   "angulo": "Tannús foi eleito pelo PSDB e trocou de partido fora do prazo permitido. A defesa alegou que o PSDB havia concordado verbalmente com a saída, e ainda pode recorrer ao Tribunal Superior Eleitoral. A Câmara precisa ser comunicada para marcar a posse.",
+   "fonte": "Imprensa & Mídia",
+   "url": "https://imprensaemidia.com.br/noticia/tre-mg-determina-cassacao-imediata-de-ronaldo-tannus-e-posse-de-suplente-em-uberlandia",
+   "data": "2026-12-21"
+  },
+  "edicao_de": "2026-12-27",
+  "fatos": [],
+  "previa": "1-3l9r3h"
+ },
+ {
+  "endereco": "alerta-vermelho-de-calor-e-prorrogado-ate-terca",
+  "publicada": "2026-12-27",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Alerta vermelho de calor é prorrogado até terça",
+   "resumo": "O aviso de grande perigo do Inmet para Uberlândia e Uberaba vale agora até as 23h59 de 29/12. A temperatura fica 5 °C acima da média.",
+   "angulo": "Beba água ao longo do dia e evite o sol das 10h às 16h. Idosos, crianças e quem trabalha na rua correm mais risco. Emergência médica: 192 (SAMU).",
+   "fonte": "O Tempo",
+   "url": "https://www.otempo.com.br/tempo/2026/12/27/uberlandia-e-mais-1-cidade-de-mg-em-alerta-vermelho-5c-acima-da-media-ameaca-a-saude-diz-inmet",
+   "data": "2026-12-27"
+  },
+  "edicao_de": "2026-12-27",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2026-12-29",
+    "texto": "Fim previsto do alerta de onda de calor, às 23h59.",
+    "url": "https://www.otempo.com.br/tempo/2026/12/27/uberlandia-e-mais-1-cidade-de-mg-em-alerta-vermelho-5c-acima-da-media-ameaca-a-saude-diz-inmet"
+   }
+  ],
+  "previa": "1-rwey3x"
+ },
+ {
+  "endereco": "quem-viaja-no-ano-novo-tera-fiscalizacao-reforcada",
+  "publicada": "2026-12-27",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Quem viaja no Ano-Novo terá fiscalização reforçada",
+   "resumo": "A operação da Polícia Rodoviária Federal vai de 30/12 a 3/1. A EPR Triângulo espera mais de 320 mil veículos em suas rodovias entre 23/12 e 3/1.",
+   "angulo": "Na BR-050, o foco da fiscalização são as motos. Emergência nas rodovias federais: 191, a qualquer hora.",
+   "fonte": "Paranaíba Mais",
+   "url": "https://paranaibamais.com.br/seguranca/vai-viajar-operacao-rodovida-reforca-fiscalizacao-nas-brs-de-uberlandia-no-natal/",
+   "data": "2026-12-23"
+  },
+  "edicao_de": "2026-12-27",
+  "fatos": [],
+  "previa": "1-mbh8jo"
+ },
+ {
+  "endereco": "aeroporto-tem-27-mais-assentos-no-fim-de-ano",
+  "publicada": "2026-12-27",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Aeroporto tem 27% mais assentos no fim de ano",
+   "resumo": "São mais de 54 mil lugares em voos entre 23/12 e 3/1, segundo a Aena, que administra o terminal.",
+   "angulo": "Na rede da Aena, os próximos dias mais cheios são 29/12 e 3/1. Vale chegar com folga.",
+   "fonte": "JM Online",
+   "url": "https://jmonline.com.br/cidade/oferta-de-assentos-em-voos-no-aeroporto-de-uberaba-quase-dobra-nas-festas-de-fim-de-ano-1.695473",
+   "data": "2026-12-20"
+  },
+  "edicao_de": "2026-12-27",
+  "fatos": [],
+  "previa": "1-175kwk8"
  }
 ]
