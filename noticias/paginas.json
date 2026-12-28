@@ -709,5 +709,28 @@
    }
   ],
   "previa": "1-1or15br"
+ },
+ {
+  "endereco": "luzes-de-natal-ficam-acesas-ate-20-de-janeiro",
+  "publicada": "2026-12-28",
+  "edicao": {
+   "tag": "Prefeitura",
+   "titulo": "Luzes de Natal ficam acesas até 20 de janeiro",
+   "resumo": "A decoração está em praças como Tubal Vilela, Sérgio Pacheco e Clarimundo Carneiro, no Parque do Sabiá e em quatro distritos: Tapuirama, Cruzeiro dos Peixotos, Martinésia e Miraporanga.",
+   "angulo": "O texto da Prefeitura não informa o custo da decoração nem dos dias a mais.",
+   "fonte": "Prefeitura de Uberlândia",
+   "url": "https://www.uberlandia.mg.gov.br/2026/12/28/prefeitura-segue-com-a-iluminacao-do-natal-de-luz-ate-o-dia-20-de-janeiro-de-2027/",
+   "data": "2026-12-28"
+  },
+  "edicao_de": "2026-12-28",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2027-01-20",
+    "texto": "Último dia da iluminação do Natal de Luz.",
+    "url": "https://www.uberlandia.mg.gov.br/2026/12/28/prefeitura-segue-com-a-iluminacao-do-natal-de-luz-ate-o-dia-20-de-janeiro-de-2027/"
+   }
+  ],
+  "previa": "1-1mjywga"
  }
 ]
