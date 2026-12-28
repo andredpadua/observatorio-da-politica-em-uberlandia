@@ -127,14 +127,7 @@
   },
   "edicao_de": "2026-12-23",
   "previa": "1-9h8uh0",
-  "fatos": [
-   {
-    "tipo": "agenda",
-    "data": "2026-12-31",
-    "texto": "Réveillon no Parque do Sabiá, das 16h à 1h.",
-    "url": "https://www.uberlandia.mg.gov.br/2026/12/21/virada-das-aguas-reveillon-2026-2027-tem-detalhes-definidos/"
-   }
-  ]
+  "fatos": []
  },
  {
   "endereco": "camara-aprova-orcamento-de-r-5-92-bilhoes-para-2027",
@@ -576,5 +569,145 @@
   "edicao_de": "2026-12-27",
   "fatos": [],
   "previa": "1-175kwk8"
+ },
+ {
+  "endereco": "onibus-do-reveillon-saem-do-terminal-central",
+  "publicada": "2026-12-28",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Ônibus do Réveillon saem do Terminal Central",
+   "resumo": "Em 31/12, a linha S907 parte da plataforma E de hora em hora, das 15h30 às 22h30, até o portão da Rua Haia. Na volta, as linhas S906, S907 e S908 saem à 1h30 do mesmo ponto.",
+   "angulo": "As linhas comuns param à meia-noite, e há só um horário de volta. Quem perder o ônibus da 1h30 precisa de outro transporte.",
+   "fonte": "Prefeitura de Uberlândia",
+   "url": "https://www.uberlandia.mg.gov.br/2026/12/28/prefeitura-vai-disponibilizar-linhas-especiais-de-onibus-para-a-virada-das-aguas-reveillon-2026-2027/",
+   "data": "2026-12-28"
+  },
+  "edicao_de": "2026-12-28",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2026-12-31",
+    "texto": "Réveillon no Parque do Sabiá, das 16h à 1h. Ônibus especiais saem do Terminal Central das 15h30 às 22h30.",
+    "url": "https://www.uberlandia.mg.gov.br/2026/12/28/prefeitura-vai-disponibilizar-linhas-especiais-de-onibus-para-a-virada-das-aguas-reveillon-2026-2027/"
+   }
+  ],
+  "previa": "1-8u4wop"
+ },
+ {
+  "endereco": "granizo-e-vento-de-61-km-h-atingem-a-cidade-no-domingo",
+  "publicada": "2026-12-28",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Granizo e vento de 61 km/h atingem a cidade no domingo",
+   "resumo": "A Defesa Civil mandou alerta extremo aos celulares na tarde de 27/12. O Jardim Célia teve 41,6 mm de chuva até as 18h. No Canaã, os Bombeiros foram chamados por causa de seis árvores caídas.",
+   "angulo": "Foi o segundo dia seguido de estragos na zona oeste. Poda preventiva e drenagem pesam mais quando o temporal se repete.",
+   "fonte": "Paranaíba Mais",
+   "url": "https://paranaibamais.com.br/tempo/moradores-registram-chuva-com-granizo-em-uberlandia-defesa-civil-emite-alerta-extremo/",
+   "data": "2026-12-27"
+  },
+  "edicao_de": "2026-12-28",
+  "fatos": [],
+  "previa": "1-1v8b1lh"
+ },
+ {
+  "endereco": "obra-de-esgoto-da-zona-sul-chega-a-86",
+  "publicada": "2026-12-28",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Obra de esgoto da zona sul chega a 86%",
+   "resumo": "O Interceptor Sul tem 13 km e custa R$ 64 milhões. Atende bairros como São Jorge, Shopping Park, Laranjeiras e Gávea. O trecho da Avenida dos Vinhedos ficou para 2027.",
+   "angulo": "A capacidade quase triplica, de 500 para 1.450 litros por segundo. Isso abre espaço para cerca de 100 mil moradias novas, que também vão pedir ônibus, escola e posto de saúde.",
+   "fonte": "Prefeitura de Uberlândia",
+   "url": "https://www.uberlandia.mg.gov.br/2026/12/28/obras-do-interceptor-sul-atingem-86-de-execucao-e-avancam-na-ampliacao-do-esgotamento-sanitario-de-uberlandia/",
+   "data": "2026-12-28"
+  },
+  "edicao_de": "2026-12-28",
+  "fatos": [
+   {
+    "tipo": "prefeitura",
+    "data": "2026-12-28",
+    "texto": "Interceptor Sul em 86%",
+    "url": "https://www.uberlandia.mg.gov.br/2026/12/28/obras-do-interceptor-sul-atingem-86-de-execucao-e-avancam-na-ampliacao-do-esgotamento-sanitario-de-uberlandia/"
+   }
+  ],
+  "previa": "1-dx1r30"
+ },
+ {
+  "endereco": "dmae-fez-6-263-ligacoes-novas-de-agua-em-2026",
+  "publicada": "2026-12-28",
+  "edicao": {
+   "tag": "Prefeitura",
+   "titulo": "Dmae fez 6.263 ligações novas de água em 2026",
+   "resumo": "O balanço de dois anos cita 8,2 km de redes instaladas ou trocadas e poços novos em Tapuirama e Cruzeiro dos Peixotos.",
+   "angulo": "O texto não traz o gasto nem o índice de perda de água. Os dois números ajudariam na audiência sobre o reajuste, em 5 de janeiro.",
+   "fonte": "Prefeitura de Uberlândia",
+   "url": "https://www.uberlandia.mg.gov.br/2026/12/28/dmae-avanca-na-modernizacao-do-sistema-de-abastecimento-de-agua-nos-ultimos-dois-anos/",
+   "data": "2026-12-28"
+  },
+  "edicao_de": "2026-12-28",
+  "fatos": [],
+  "previa": "1-i1ojhf"
+ },
+ {
+  "endereco": "ultima-semana-do-ano-pode-ficar-ate-7-c-acima-da-media",
+  "publicada": "2026-12-28",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Última semana do ano pode ficar até 7 °C acima da média",
+   "resumo": "A previsão vai até 3/1, com tardes quentes e noites abafadas. No dia 31, pode haver pancadas isoladas à tarde e à noite.",
+   "angulo": "A previsão para a hora da virada ainda depende dos próximos boletins da Defesa Civil.",
+   "fonte": "Paranaíba Mais",
+   "url": "https://paranaibamais.com.br/tempo/anomalia-termica-uberlandia-deve-registrar-calor-7c-acima-da-media-na-ultima-semana-do-ano/",
+   "data": "2026-12-27"
+  },
+  "edicao_de": "2026-12-28",
+  "fatos": [],
+  "previa": "1-df6ysb"
+ },
+ {
+  "endereco": "velorio-de-geraldinho-rezende-passa-para-terca-29",
+  "publicada": "2026-12-28",
+  "edicao": {
+   "tag": "Câmara",
+   "titulo": "Velório de Geraldinho Rezende passa para terça (29)",
+   "resumo": "O ex-vereador será velado das 9h às 14h, no plenário da Câmara, aberto ao público. A família pediu mais tempo para a despedida.",
+   "angulo": "É a segunda mudança de data. O horário do enterro, no Cemitério São Pedro, ainda não foi confirmado.",
+   "fonte": "Paranaíba Mais",
+   "url": "https://paranaibamais.com.br/obituario/velorio-de-geraldinho-rezende-e-remarcado-para-terca-feira-29-na-camara-de-uberlandia/",
+   "data": "2026-12-27"
+  },
+  "edicao_de": "2026-12-28",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2026-12-29",
+    "texto": "Velório de Geraldinho Rezende, das 9h às 14h, no plenário da Câmara.",
+    "url": "https://paranaibamais.com.br/obituario/velorio-de-geraldinho-rezende-e-remarcado-para-terca-feira-29-na-camara-de-uberlandia/"
+   }
+  ],
+  "previa": "1-x12rt1"
+ },
+ {
+  "endereco": "tres-suplentes-ganham-cadeira-em-2027",
+  "publicada": "2026-12-28",
+  "edicao": {
+   "tag": "Câmara",
+   "titulo": "Três suplentes ganham cadeira em 2027",
+   "resumo": "Fábio Depin entra na vaga de Anderson Lima (PL), e Lourival Santos, na de Fabão (PV), os dois em 2 de fevereiro. Sérgio do Bom Preço substitui Jair Ferraz, que vai para a Secretaria de Cultura e Turismo.",
+   "angulo": "A conta não inclui a vaga de Ronaldo Tannús (Podemos), cassado pela Justiça Eleitoral. Com ela, seriam quatro trocas.",
+   "fonte": "Revista Soberana",
+   "url": "https://revistasoberana.com.br/2026/12/15/fabio-depin-assume-vaga-de-anderson-lima-na-camara-de-uberlandia-legislativo-tera-tres-mudancas-em-2027/",
+   "data": "2026-12-15"
+  },
+  "edicao_de": "2026-12-28",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2027-02-02",
+    "texto": "Fábio Depin e Lourival Santos tomam posse como vereadores.",
+    "url": "https://revistasoberana.com.br/2026/12/15/fabio-depin-assume-vaga-de-anderson-lima-na-camara-de-uberlandia-legislativo-tera-tres-mudancas-em-2027/"
+   }
+  ],
+  "previa": "1-1or15br"
  }
 ]
