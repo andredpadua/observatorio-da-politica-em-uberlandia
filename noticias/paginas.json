@@ -991,7 +991,8 @@
   },
   "edicao_de": "2026-12-30",
   "fatos": [],
-  "previa": "1-solftv"
+  "previa": "1-solftv",
+  "retirada": "auto"
  },
  {
   "endereco": "fogos-com-estouro-sao-proibidos-em-toda-a-cidade",
@@ -1102,5 +1103,53 @@
   },
   "fatos": [],
   "previa": "1-1jiuycl"
+ },
+ {
+  "endereco": "camara-tem-dez-dias-para-dar-posse-a-guilherme-de-freitas",
+  "publicada": "2026-12-30",
+  "edicao": {
+   "tag": "Câmara",
+   "titulo": "Câmara tem dez dias para dar posse a Guilherme de Freitas",
+   "resumo": "A Justiça Eleitoral notificou a Câmara na terça (29). Ele é o primeiro suplente da federação PSDB-Cidadania e entra na vaga de Ronaldo Tannús (Podemos), cassado por trocar de partido.",
+   "angulo": "A data da posse ainda não foi divulgada. Tannús recorreu ao Tribunal Superior Eleitoral.",
+   "fonte": "Paranaíba Mais",
+   "url": "https://paranaibamais.com.br/politica/camara-de-uberlandia-e-notificada-a-dar-posse-ao-suplente-de-ronaldo-tannus-guilherme-de-freitas/",
+   "data": "2026-12-30"
+  },
+  "edicao_de": "2026-12-30",
+  "fatos": [],
+  "previa": "1-xokpcq"
+ },
+ {
+  "endereco": "saude-tera-r-45-2-milhoes-para-cinco-unidades-novas",
+  "publicada": "2026-12-30",
+  "edicao": {
+   "tag": "Prefeitura",
+   "titulo": "Saúde terá R$ 45,2 milhões para cinco unidades novas",
+   "resumo": "A lista tem uma policlínica na zona sul, a UPA Monte Hebron, na zona oeste, e três postos de Saúde da Família, ainda sem endereço. Outros R$ 10,5 milhões vão reformar sete UAIs.",
+   "angulo": "O dinheiro vem de um fundo federal. Faltam os editais e as datas das obras. As UAIs da lista são Roosevelt, Planalto, Luizote, Tibery, Pampulha, Martins e Morumbi.",
+   "fonte": "Prefeitura de Uberlândia",
+   "url": "https://www.uberlandia.mg.gov.br/2026/12/30/prefeitura-garante-recursos-para-construir-cinco-novas-unidades-de-saude-e-modernizar-outras-sete-a-partir-de-2027/",
+   "data": "2026-12-30"
+  },
+  "edicao_de": "2026-12-30",
+  "fatos": [],
+  "previa": "1-1fnopgo"
+ },
+ {
+  "endereco": "justica-cobra-explicacao-sobre-veto-a-comida-no-reveillon",
+  "publicada": "2026-12-30",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Justiça cobra explicação sobre veto a comida no Réveillon",
+   "resumo": "A Prefeitura tem seis horas para justificar a proibição geral de alimentos e bebidas não alcoólicas. A decisão saiu hoje (30), na ação popular do vereador Conrado Augusto (MDB). Água mineral em garrafa plástica já está liberada.",
+   "angulo": "As regras continuam valendo até nova decisão. O juiz também quer saber como entram celíacos, diabéticos e pessoas com autismo que levam a própria comida. A festa começa às 16h de quinta (31), no Parque do Sabiá.",
+   "fonte": "Paranaíba Mais",
+   "url": "https://paranaibamais.com.br/justica/justica-da-6-horas-para-prefeitura-de-uberlandia-explicar-restricoes-no-reveillon-das-aguas/",
+   "data": "2026-12-30"
+  },
+  "edicao_de": "2026-12-30",
+  "fatos": [],
+  "previa": "1-1b2y8jq"
  }
 ]
