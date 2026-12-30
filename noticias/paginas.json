@@ -914,5 +914,193 @@
   "edicao_de": "2026-12-29",
   "fatos": [],
   "previa": "1-cvp2nw"
+ },
+ {
+  "endereco": "o-que-abre-e-fecha-de-quinta-a-domingo",
+  "publicada": "2026-12-30",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "O que abre e fecha de quinta a domingo",
+   "resumo": "Postos de saúde fecham de 31/12 a 3/1, e as UAIs mantêm o pronto atendimento. O lixo é recolhido em 31/12 e 2/1, e não há coleta em 1º nem em 3/1. Os ônibus têm horário de dia útil na quinta, de domingo na sexta e no domingo, e de sábado no dia 2.",
+   "angulo": "Ecopontos funcionam até as 12h de quinta e das 7h às 19h de sábado. Falta de água ou vazamento: 115, no Dmae.",
+   "fonte": "Prefeitura de Uberlândia",
+   "url": "https://www.uberlandia.mg.gov.br/2026/12/30/veja-como-ficam-os-servicos-municipais-desta-quinta-31-ate-domingo-3/",
+   "data": "2026-12-30"
+  },
+  "edicao_de": "2026-12-30",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2027-01-01",
+    "texto": "Sem coleta de lixo. Ônibus com horário de domingo. UAIs abertas.",
+    "url": "https://www.uberlandia.mg.gov.br/2026/12/30/veja-como-ficam-os-servicos-municipais-desta-quinta-31-ate-domingo-3/"
+   },
+   {
+    "tipo": "agenda",
+    "data": "2027-01-04",
+    "texto": "Postos de saúde reabrem depois do Ano-Novo.",
+    "url": "https://www.uberlandia.mg.gov.br/2026/12/30/veja-como-ficam-os-servicos-municipais-desta-quinta-31-ate-domingo-3/"
+   }
+  ],
+  "previa": "1-nvyvog"
+ },
+ {
+  "endereco": "aluguel-do-caps-norte-custa-r-720-mil-em-cinco-anos",
+  "publicada": "2026-12-30",
+  "edicao": {
+   "tag": "Dinheiro público",
+   "titulo": "Aluguel do CAPS Norte custa R$ 720 mil em cinco anos",
+   "resumo": "O contrato vai de 1º/1/2027 a 31/12/2031, por R$ 12 mil ao mês, sem licitação. O centro de saúde mental funciona desde 2021 na Rua Alexandre Marques, 399, no Martins.",
+   "angulo": "A comissão da Prefeitura avaliou o aluguel em R$ 14.728,76, então o valor pago ficou 18,5% abaixo. O processo diz que não foi achado outro imóvel com o espaço exigido.",
+   "fonte": "PNCP",
+   "url": "https://pncp.gov.br/app/editais/18431312000620/2026/625",
+   "data": "2026-12-29"
+  },
+  "edicao_de": "2026-12-30",
+  "apuracao": {
+   "eixo": "Dinheiro público",
+   "titulo": "CAPS Norte fica no Martins até 2031, com aluguel de R$ 12 mil",
+   "resumo": "A Prefeitura contratou o imóvel sem licitação, o que a lei permite quando o prédio tem características que justificam a escolha. A avaliação oficial era de R$ 14.728,76 por mês. A proposta aceita ficou R$ 2.728,76 abaixo.",
+   "porque": "São R$ 720 mil em cinco anos, com reajuste pela inflação. O serviço está no endereço desde 2021, e a mudança interromperia o atendimento em saúde mental.",
+   "doc": "Processo 675/2026 no PNCP",
+   "url": "https://pncp.gov.br/app/editais/18431312000620/2026/625",
+   "docs": [],
+   "data": "2026-12-29"
+  },
+  "fatos": [
+   {
+    "tipo": "prefeitura",
+    "data": "2026-12-29",
+    "texto": "CAPS Norte segue no Martins",
+    "url": "https://pncp.gov.br/app/editais/18431312000620/2026/625"
+   }
+  ],
+  "previa": "1-rqyyre"
+ },
+ {
+  "endereco": "agua-mineral-em-garrafa-plastica-pode-entrar-no-reveillon",
+  "publicada": "2026-12-30",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Água mineral em garrafa plástica pode entrar no Réveillon",
+   "resumo": "A regra segue um decreto federal de agosto. Também entram remédio e alimento para quem tem condição de saúde específica. Vidro, caixa térmica, copo térmico, guarda-chuva e cadeira de praia ficam de fora.",
+   "angulo": "A festa no Parque do Sabiá vai das 16h de 31/12 à 1h, sob alerta de calor. Levar água é o cuidado mais simples.",
+   "fonte": "Paranaíba Mais",
+   "url": "https://paranaibamais.com.br/comportamento/vai-a-virada-das-aguas-em-uberlandia-veja-o-que-sera-permitido-ou-nao-no-evento/",
+   "data": "2026-12-29"
+  },
+  "edicao_de": "2026-12-30",
+  "fatos": [],
+  "previa": "1-solftv"
+ },
+ {
+  "endereco": "fogos-com-estouro-sao-proibidos-em-toda-a-cidade",
+  "publicada": "2026-12-30",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Fogos com estouro são proibidos em toda a cidade",
+   "resumo": "A Lei 13.682, de 2022, veta a venda e a queima de fogos de estampido, bombas e morteiros. A Cemig alerta para o risco perto da rede elétrica.",
+   "angulo": "Objeto preso ao fio não deve ser tocado. O telefone da Cemig é o 116.",
+   "fonte": "Paranaíba Mais",
+   "url": "https://paranaibamais.com.br/seguranca/vai-soltar-fogos-no-reveillon-cemig-faz-alerta-e-uberlandia-tem-proibicao/",
+   "data": "2026-12-29"
+  },
+  "edicao_de": "2026-12-30",
+  "fatos": [],
+  "previa": "1-3acqx4"
+ },
+ {
+  "endereco": "alerta-vermelho-de-calor-vai-ate-sabado-2",
+  "publicada": "2026-12-30",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Alerta vermelho de calor vai até sábado (2)",
+   "resumo": "O Instituto Nacional de Meteorologia ampliou o aviso de grande perigo até as 23h59 de 2 de janeiro. A temperatura fica 5 °C acima da média. O prazo anterior acabava hoje.",
+   "angulo": "O calor pega a virada inteira. Água, sombra e atenção a idosos e crianças evitam a maior parte dos problemas.",
+   "fonte": "Metrópoles",
+   "url": "https://www.metropoles.com/brasil/onda-de-calor-inmet-amplia-alerta-vermelho-para-15-estados-e-df",
+   "data": "2026-12-30"
+  },
+  "edicao_de": "2026-12-30",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2027-01-02",
+    "texto": "Fim previsto do alerta de onda de calor, às 23h59.",
+    "url": "https://www.metropoles.com/brasil/onda-de-calor-inmet-amplia-alerta-vermelho-para-15-estados-e-df"
+   }
+  ],
+  "previa": "1-lb17df"
+ },
+ {
+  "endereco": "ferias-de-9-mil-servidores-da-educacao-sao-pagas-hoje",
+  "publicada": "2026-12-30",
+  "edicao": {
+   "tag": "Prefeitura",
+   "titulo": "Férias de 9 mil servidores da Educação são pagas hoje",
+   "resumo": "São mais de R$ 31 milhões. O prazo legal ia até a primeira quinzena de janeiro.",
+   "angulo": "O dinheiro já era devido: a novidade é a data. O depósito cai ao longo do dia.",
+   "fonte": "Prefeitura de Uberlândia",
+   "url": "https://www.uberlandia.mg.gov.br/2026/12/30/prefeitura-adianta-pagamento-de-ferias-dos-servidores-da-educacao-e-injeta-mais-de-r-31-milhoes-na-economia/",
+   "data": "2026-12-30"
+  },
+  "edicao_de": "2026-12-30",
+  "fatos": [
+   {
+    "tipo": "prefeitura",
+    "data": "2026-12-30",
+    "texto": "Férias da Educação pagas hoje",
+    "url": "https://www.uberlandia.mg.gov.br/2026/12/30/prefeitura-adianta-pagamento-de-ferias-dos-servidores-da-educacao-e-injeta-mais-de-r-31-milhoes-na-economia/"
+   }
+  ],
+  "previa": "1-ny61dy"
+ },
+ {
+  "endereco": "prefeitura-soma-r-30-4-bilhoes-em-investimentos-anunciados",
+  "publicada": "2026-12-30",
+  "edicao": {
+   "tag": "Prefeitura",
+   "titulo": "Prefeitura soma R$ 30,4 bilhões em investimentos anunciados",
+   "resumo": "O balanço de 2025 e 2026 tem R$ 23,3 bilhões de empresas nacionais e R$ 7,1 bilhões de estrangeiras.",
+   "angulo": "O texto não diz quanto já saiu do papel nem quantos empregos foram criados.",
+   "fonte": "Prefeitura de Uberlândia",
+   "url": "https://www.uberlandia.mg.gov.br/2026/12/30/com-r-304-bilhoes-em-investimentos-atraidos-uberlandia-consolida-avancos-em-empreendedorismo-e-inovacao-nos-ultimos-dois-anos/",
+   "data": "2026-12-30"
+  },
+  "edicao_de": "2026-12-30",
+  "fatos": [],
+  "previa": "1-1vbofly"
+ },
+ {
+  "endereco": "hemocentro-abre-so-ate-as-12h-de-quinta",
+  "publicada": "2026-12-30",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Hemocentro abre só até as 12h de quinta",
+   "resumo": "O atendimento em 31/12 vai das 7h às 12h. A unidade fecha em 1º e 2/1.",
+   "angulo": "Doar antes do feriado ajuda o estoque nos dias de mais acidentes nas estradas.",
+   "fonte": "Paranaíba Mais",
+   "url": "https://paranaibamais.com.br/saude/hemocentros-de-uberlandia-e-uberaba-terao-funcionamento-especial-na-virada-do-ano-veja-agenda-e-como-doar/",
+   "data": "2026-12-29"
+  },
+  "edicao_de": "2026-12-30",
+  "fatos": [],
+  "previa": "1-di2y5z"
+ },
+ {
+  "endereco": "prefeitura-publicou-r-214-9-milhoes-em-compras-73-em-saude",
+  "publicada": "2026-12-30",
+  "apuracao": {
+   "eixo": "Dinheiro público",
+   "titulo": "Prefeitura publicou R$ 214,9 milhões em compras, 73% em saúde",
+   "resumo": "Foram 96 licitações e contratações de 10/11 a 30/12. Entram na conta a policlínica do bairro Martins e quatro postos de saúde. Total e percentual são cálculo do observatório.",
+   "porque": "As propostas para a policlínica vão até 8 de janeiro.",
+   "doc": "Compras da Prefeitura no PNCP",
+   "url": "https://pncp.gov.br/app/editais?q=&orgaos=18431312000620",
+   "docs": [],
+   "data": "2026-12-30"
+  },
+  "fatos": [],
+  "previa": "1-1jiuycl"
  }
 ]
