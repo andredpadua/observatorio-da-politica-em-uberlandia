@@ -1151,5 +1151,154 @@
   "edicao_de": "2026-12-30",
   "fatos": [],
   "previa": "1-1b2y8jq"
+ },
+ {
+  "endereco": "prefeito-veta-90-minutos-para-voltar-ao-terminal-de-onibus",
+  "publicada": "2026-12-31",
+  "edicao": {
+   "tag": "Câmara",
+   "titulo": "Prefeito veta 90 minutos para voltar ao terminal de ônibus",
+   "resumo": "Hoje o passageiro tem 15 minutos para sair e voltar sem pagar de novo. O projeto, aprovado em 4/12, ampliava o prazo para 90. Paulo Sérgio citou o ano eleitoral, a falta de cálculo do custo e o risco de desequilíbrio no contrato.",
+   "angulo": "O veto foi total, e os vereadores podem derrubá-lo. Sem saber quanto custa a mudança, a cidade não tem como dizer se ela cabe na tarifa.",
+   "fonte": "Paranaíba Mais",
+   "url": "https://paranaibamais.com.br/politica/prefeito-veta-mais-tempo-para-voltar-aos-terminais-sem-nova-passagem-em-uberlandia/",
+   "data": "2026-12-30"
+  },
+  "edicao_de": "2026-12-31",
+  "situacao": {
+   "projeto": "Volta ao terminal em 90 minutos (Proposição de Lei 589/2026)",
+   "texto": "Aprovado em 4/12 e vetado por inteiro; a Câmara decide se mantém o veto",
+   "data": "2026-12-30"
+  },
+  "fatos": [],
+  "previa": "1-10us6j5"
+ },
+ {
+  "endereco": "iptu-de-2027-5-de-desconto-a-vista-ate-26-de-fevereiro",
+  "publicada": "2026-12-31",
+  "edicao": {
+   "tag": "Dinheiro público",
+   "titulo": "IPTU de 2027: 5% de desconto à vista até 26 de fevereiro",
+   "resumo": "O Decreto 23.271 permite pagar em seis parcelas sem desconto, de 31 de março a 30 de agosto. O redutor sobre a nova planta de valores cai de 60% para 40%, e o imposto tende a subir.",
+   "angulo": "A planta diz quanto vale cada imóvel. Com redutor menor, uma parte maior da alta chega ao carnê. Em 2028, o redutor cai para 20%.",
+   "fonte": "Paranaíba Mais",
+   "url": "https://paranaibamais.com.br/economia/iptu-prefeitura-de-uberlandia-publica-regras-de-calculo-e-imposto-deve-ficar-mais-caro-em-2027/",
+   "data": "2026-12-30"
+  },
+  "edicao_de": "2026-12-31",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2027-02-26",
+    "texto": "Último dia do IPTU à vista com 5% de desconto.",
+    "url": "https://paranaibamais.com.br/economia/iptu-prefeitura-de-uberlandia-publica-regras-de-calculo-e-imposto-deve-ficar-mais-caro-em-2027/"
+   },
+   {
+    "tipo": "agenda",
+    "data": "2027-03-31",
+    "texto": "Vence a primeira das seis parcelas do IPTU.",
+    "url": "https://paranaibamais.com.br/economia/iptu-prefeitura-de-uberlandia-publica-regras-de-calculo-e-imposto-deve-ficar-mais-caro-em-2027/"
+   },
+   {
+    "tipo": "prefeitura",
+    "data": "2026-12-30",
+    "texto": "Regras do IPTU de 2027",
+    "url": "https://paranaibamais.com.br/economia/iptu-prefeitura-de-uberlandia-publica-regras-de-calculo-e-imposto-deve-ficar-mais-caro-em-2027/"
+   }
+  ],
+  "previa": "1-147cq5y"
+ },
+ {
+  "endereco": "taxa-de-lixo-sobe-5-24-e-perde-o-desconto-progressivo",
+  "publicada": "2026-12-31",
+  "edicao": {
+   "tag": "Dinheiro público",
+   "titulo": "Taxa de lixo sobe 5,24% e perde o desconto progressivo",
+   "resumo": "Os carnês começam a ser entregues em 4 de janeiro a apartamentos, casas de colônia e imóveis com água suspensa. Os outros recebem a cobrança na conta de água. Dá para pagar à vista ou em até 12 vezes.",
+   "angulo": "Quem tinha o desconto previsto em lei verá uma alta maior que os 5,24%. Tarifa Social e isentos de IPTU seguem sem pagar.",
+   "fonte": "Prefeitura de Uberlândia",
+   "url": "https://www.uberlandia.mg.gov.br/2026/12/30/carnes-da-taxa-de-coleta-de-lixo-de-2027-comecarao-a-ser-distribuidos-a-partir-de-4-de-janeiro/",
+   "data": "2026-12-30"
+  },
+  "edicao_de": "2026-12-31",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2027-01-04",
+    "texto": "Começa a entrega dos carnês da taxa de lixo.",
+    "url": "https://www.uberlandia.mg.gov.br/2026/12/30/carnes-da-taxa-de-coleta-de-lixo-de-2027-comecarao-a-ser-distribuidos-a-partir-de-4-de-janeiro/"
+   },
+   {
+    "tipo": "prefeitura",
+    "data": "2026-12-30",
+    "texto": "Taxa de lixo sobe 5,24%",
+    "url": "https://www.uberlandia.mg.gov.br/2026/12/30/carnes-da-taxa-de-coleta-de-lixo-de-2027-comecarao-a-ser-distribuidos-a-partir-de-4-de-janeiro/"
+   }
+  ],
+  "previa": "1-a51e7j"
+ },
+ {
+  "endereco": "estradas-ficam-mais-cheias-hoje-ate-as-16h",
+  "publicada": "2026-12-31",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Estradas ficam mais cheias hoje até as 16h",
+   "resumo": "A operação da Polícia Rodoviária Federal vai até domingo (3) nas BRs 050, 365 e 452. A concessionária EPR Triângulo prevê 6,5% mais carros no Réveillon. Na volta, o pico começa ao meio-dia de domingo.",
+   "angulo": "De janeiro a novembro, 135 pessoas morreram nas estradas federais de Minas em acidentes com chuva, garoa ou neblina.",
+   "fonte": "Paranaíba Mais",
+   "url": "https://paranaibamais.com.br/transito/vai-viajar-hoje-operacao-ano-novo-reforca-fiscalizacao-nas-brs-de-uberlandia/",
+   "data": "2026-12-31"
+  },
+  "edicao_de": "2026-12-31",
+  "fatos": [],
+  "previa": "1-5u2rk4"
+ },
+ {
+  "endereco": "recapeamento-chega-a-rua-espirito-santo-e-ao-santa-maria",
+  "publicada": "2026-12-31",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Recapeamento chega à Rua Espírito Santo e ao Santa Maria",
+   "resumo": "As equipes trabalharam em 29 e 30/12 na Rua Espírito Santo, no bairro Brasil, e na Avenida Alexandre Ribeiro Guimarães. O programa prevê 96 km de vias em mais de 40 bairros até o fim de 2027.",
+   "angulo": "A lista completa dos 133 trechos, com data, ajudaria o morador a cobrar.",
+   "fonte": "Prefeitura de Uberlândia",
+   "url": "https://www.uberlandia.mg.gov.br/2026/12/30/prefeitura-executa-recapeamento-nos-setores-central-e-sul-de-uberlandia/",
+   "data": "2026-12-30"
+  },
+  "edicao_de": "2026-12-31",
+  "fatos": [],
+  "previa": "1-utc36f"
+ },
+ {
+  "endereco": "der-mg-abre-concurso-com-155-vagas-e-prova-na-cidade",
+  "publicada": "2026-12-31",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "DER-MG abre concurso com 155 vagas e prova na cidade",
+   "resumo": "São vagas de fiscal e de gestor, de níveis médio e superior. As inscrições vão de 1º a 30 de março, e a prova é em 2 de maio. O vencimento básico de nível superior é de R$ 2.781,74.",
+   "angulo": "As taxas são de R$ 60 e R$ 90. O pedido de isenção só pode ser feito de 1º a 3 de março.",
+   "fonte": "Diário do Rio Doce",
+   "url": "https://drd.com.br/der-mg-publica-edital-de-concurso-publico-com-155-vagas-de-niveis-medio-e-superior/",
+   "data": "2026-12-30"
+  },
+  "edicao_de": "2026-12-31",
+  "fatos": [],
+  "previa": "1-pkpyit"
+ },
+ {
+  "endereco": "prefeitura-publicou-r-177-6-milhoes-em-compras-72-em-saude",
+  "publicada": "2026-12-31",
+  "apuracao": {
+   "eixo": "Dinheiro público",
+   "titulo": "Prefeitura publicou R$ 177,6 milhões em compras, 72% em saúde",
+   "resumo": "Foram 92 licitações e contratações de 11/11 a 31/12. A reabilitação de pessoas com deficiência e oito postos de saúde estão entre as maiores. Total e percentual são cálculo do observatório.",
+   "porque": "A policlínica do bairro Martins, de 10/11, ficou fora deste período. As propostas para ela vão até 8 de janeiro.",
+   "doc": "Compras da Prefeitura no PNCP",
+   "url": "https://pncp.gov.br/app/editais?q=&orgaos=18431312000620",
+   "docs": [],
+   "data": "2026-12-31"
+  },
+  "fatos": [],
+  "previa": "1-m612kb"
  }
 ]
