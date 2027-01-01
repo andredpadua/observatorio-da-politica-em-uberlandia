@@ -1332,5 +1332,118 @@
   "edicao_de": "2026-12-31",
   "fatos": [],
   "previa": "1-6zasdf"
+ },
+ {
+  "endereco": "sargento-ednaldo-preside-a-camara-ate-o-fim-de-2028",
+  "publicada": "2027-01-01",
+  "edicao": {
+   "tag": "Câmara",
+   "titulo": "Sargento Ednaldo preside a Câmara até o fim de 2028",
+   "resumo": "O mandato da nova Mesa começa hoje. Pezão do Esporte (DC), Janaína Guimarães (PL) e Elinho da Academia (Mobiliza) são os vices. Zezinho Mendonça, que deixa a presidência, vira 1º secretário e responde pelas despesas.",
+   "angulo": "O novo presidente começa com trocas de vereador já marcadas e com o veto aos 90 minutos no terminal de ônibus para pôr em votação.",
+   "fonte": "Câmara de Uberlândia",
+   "url": "https://www.camarauberlandia.mg.gov.br/imprensa/noticias/mesa-diretora-da-camara-municipal-para-o-bienio-2027-2028-sera-empossada-nesta-segunda-feira-14-1",
+   "data": "2026-12-10"
+  },
+  "edicao_de": "2027-01-01",
+  "fatos": [],
+  "previa": "1-l77cpu"
+ },
+ {
+  "endereco": "aluguel-do-centro-de-documentacao-custa-r-47-mil-por-mes",
+  "publicada": "2027-01-01",
+  "edicao": {
+   "tag": "Dinheiro público",
+   "titulo": "Aluguel do Centro de Documentação custa R$ 47 mil por mês",
+   "resumo": "O contrato de cinco anos começa hoje e soma R$ 2,82 milhões, sem licitação. O prédio fica na Avenida Floriano Peixoto, 2690, no bairro Aparecida, e já abriga o arquivo da Prefeitura.",
+   "angulo": "O dono pediu R$ 50 mil e citou um telhado novo de R$ 500 mil. A Prefeitura fechou em R$ 47 mil, que chamou de teto do orçamento.",
+   "fonte": "PNCP",
+   "url": "https://pncp.gov.br/app/editais/18431312000620/2026/612",
+   "data": "2026-12-16"
+  },
+  "edicao_de": "2027-01-01",
+  "apuracao": {
+   "eixo": "Dinheiro público",
+   "titulo": "Centro de Documentação fica no Aparecida, com aluguel de R$ 47 mil",
+   "resumo": "A Prefeitura renovou a locação sem licitação, o que a lei permite quando o prédio tem características que justificam a escolha. Na negociação, entre setembro e outubro, o dono pediu R$ 50 mil por mês. O contrato de 60 meses soma R$ 2,82 milhões.",
+   "porque": "O preço fica fixo por um ano e depois pode ser reajustado a pedido do dono.",
+   "doc": "Processo 637/2026 no PNCP",
+   "url": "https://pncp.gov.br/app/editais/18431312000620/2026/612",
+   "docs": [],
+   "data": "2026-12-16"
+  },
+  "fatos": [],
+  "previa": "1-19v1tfg"
+ },
+ {
+  "endereco": "reveillon-do-parque-do-sabia-reune-35-mil-pessoas",
+  "publicada": "2027-01-01",
+  "edicao": {
+   "tag": "Prefeitura",
+   "titulo": "Réveillon do Parque do Sabiá reúne 35 mil pessoas",
+   "resumo": "A festa foi das 16h às 1h, com 15 minutos de fogos de baixo ruído. Mais de 120 servidores trabalharam, e a Prefeitura conta 196 empregos diretos.",
+   "angulo": "O balanço não informa quanto a festa custou. A empresa contratada foi a B4 Small.",
+   "fonte": "Prefeitura de Uberlândia",
+   "url": "https://www.uberlandia.mg.gov.br/2027/01/01/virada-das-aguas-reveillon-2026-2027-reune-35-mil-pessoas-e-movimenta-economia-de-uberlandia/",
+   "data": "2027-01-01"
+  },
+  "edicao_de": "2027-01-01",
+  "fatos": [
+   {
+    "tipo": "prefeitura",
+    "data": "2027-01-01",
+    "texto": "Réveillon com 35 mil pessoas",
+    "url": "https://www.uberlandia.mg.gov.br/2027/01/01/virada-das-aguas-reveillon-2026-2027-reune-35-mil-pessoas-e-movimenta-economia-de-uberlandia/"
+   }
+  ],
+  "previa": "1-acjom5"
+ },
+ {
+  "endereco": "domingo-3-tem-alerta-amarelo-de-temporal",
+  "publicada": "2027-01-01",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Domingo (3) tem alerta amarelo de temporal",
+   "resumo": "O Inmet prevê até 50 mm de chuva no dia, vento de 40 a 60 km/h e granizo, da meia-noite às 23h59. Hoje a máxima é de 37 °C, com ar seco até as 20h.",
+   "angulo": "O alerta pega a volta do feriado. Com chuva forte, reduza a velocidade e não pare debaixo de árvore.",
+   "fonte": "Inmet",
+   "url": "https://avisos.inmet.gov.br/56954",
+   "data": "2027-01-01"
+  },
+  "edicao_de": "2027-01-01",
+  "fatos": [],
+  "previa": "1-112t8x3"
+ },
+ {
+  "endereco": "taxa-de-lixo-pode-ser-separada-da-conta-de-agua",
+  "publicada": "2027-01-01",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Taxa de lixo pode ser separada da conta de água",
+   "resumo": "O pedido é feito no atendimento do Dmae, na Avenida Rondon Pacheco, 6.400, e mantém as 12 parcelas. Seguem isentos os imóveis da Tarifa Social e os que não pagam IPTU.",
+   "angulo": "Quem tinha o desconto progressivo em 2026 pode ter alta maior que os 5,24%, porque ele acabou.",
+   "fonte": "Paranaíba Mais",
+   "url": "https://paranaibamais.com.br/infraestrutura/taxa-de-lixo-em-uberlandia-veja-quem-recebe-carne-a-partir-de-segunda-4/",
+   "data": "2027-01-01"
+  },
+  "edicao_de": "2027-01-01",
+  "fatos": [],
+  "previa": "1-15rpfbu"
+ },
+ {
+  "endereco": "prefeitura-publicou-r-173-4-milhoes-em-compras-73-em-saude",
+  "publicada": "2027-01-01",
+  "apuracao": {
+   "eixo": "Dinheiro público",
+   "titulo": "Prefeitura publicou R$ 173,4 milhões em compras, 73% em saúde",
+   "resumo": "Foram 87 licitações e contratações de 12/11 a 1º/1. A reabilitação de pessoas com deficiência e oito postos de saúde estão entre as maiores. Total e percentual são cálculo do observatório.",
+   "porque": "A policlínica do bairro Martins, de 10/11, ficou fora deste período. As propostas para ela vão até 8 de janeiro.",
+   "doc": "Compras da Prefeitura no PNCP",
+   "url": "https://pncp.gov.br/app/editais?q=&orgaos=18431312000620",
+   "docs": [],
+   "data": "2027-01-01"
+  },
+  "fatos": [],
+  "previa": "1-1ovnu3m"
  }
 ]
